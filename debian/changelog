@@ -1,8 +1,14 @@
-qcom-sensing-hub (2.3.4-0qli1~bpo13+2~) UNRELEASED; urgency=medium
+qcom-sensing-hub (2.3.4-0qli1~bpo13+3~) UNRELEASED; urgency=medium
 
   * Unreleased changes
 
- -- Debusine Action Bot <noreply@bot.invalid>  Fri, 06 Nov 2026 11:16:20 +0000
+ -- Debusine Action Bot <noreply@bot.invalid>  wed, 17 Dec 2026 11:16:20 +0000
+
+qcom-sensing-hub (2.3.4-0qli1~bpo13+2~) trixie; urgency=medium
+
+  * Axiom test for trixie-1
+
+ -- Venkata Akhil Segu <vsegu@qti.qualcomm.com>  Wed, 17 Dec 2026 12:09:43 +0000
 
 qcom-sensing-hub (2.3.4-0qli1~bpo13+1) trixie; urgency=medium
 
